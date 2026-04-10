@@ -126,6 +126,7 @@
 - [Metasploit Unleashed](https://www.offensive-security.com/metasploit-unleashed/)
 - [Awesome Penetration Testing](https://github.com/enaqx/awesome-pentest)
 - [OSCP Exam Report Template in Markdown](https://github.com/noraj/OSCP-Exam-Report-Template-Markdown)
+- [HTB Writeups](https://github.com/momenbasel/htb-writeups) - 500+ HackTheBox machine walkthroughs, challenge writeups, ProLabs, and OSCP/CPTS prep guides
 
 #### Books
 
