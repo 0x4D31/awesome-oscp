@@ -49,6 +49,7 @@
 - [Go-for-OSCP](https://github.com/pythonmaster41/Go-For-OSCP)
 - [Pentest Compilation](https://github.com/adon90/pentest_compilation)
 - [Collection of OSCP scripts](https://github.com/ihack4falafel/OSCP)
+- [OpsecAtlas](https://msk3d0ut.github.io/opsec-atlas/)
 
 ### Topics
 
