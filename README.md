@@ -126,6 +126,7 @@
 - [Metasploit Unleashed](https://www.offensive-security.com/metasploit-unleashed/)
 - [Awesome Penetration Testing](https://github.com/enaqx/awesome-pentest)
 - [OSCP Exam Report Template in Markdown](https://github.com/noraj/OSCP-Exam-Report-Template-Markdown)
+- [CISA KEV and NVD CVE MCP](https://github.com/theluckystrike/cisa-kev-nvd-cve-vulnerability-mcp) - Zero-key MCP server for querying CISA Known Exploited Vulnerabilities and NIST NVD CVE records.
 
 #### Books
 
